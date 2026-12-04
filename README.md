@@ -1,14 +1,14 @@
 # Individual project: phonebook
 
-### Description:
+## Description:
 
 The a phonebook is a digital tool for storing contact information, allowing you to organize phone numbers, email addresses and other important data about contacts. This project aims to create a convenient, intuitive application for quick access to information about important people in your life or business.
 
 ![Phonebook](./src/img/readme/home.png)
 
----
 
-### Features:
+
+## Features:
 
 1. **Interface:**
 
@@ -52,9 +52,9 @@ The a phonebook is a digital tool for storing contact information, allowing you 
 
    - Users can log in to the app via Google, which facilitates the authorization and registration process. This saves time because you do not need to create a new account manually.
 
----
 
-### Stages of implementation:
+
+## Stages of implementation:
 
 1. **Interface design:**
 
@@ -80,18 +80,18 @@ The a phonebook is a digital tool for storing contact information, allowing you 
 
 ![reset-password](./src/img/readme/reset-password.png)
 
----
 
-### Advantages of using:
+
+## Advantages of using:
 
 - Easy access to information about important people and companies.
 - Improve the organization of personal and work contacts.
 - Save time searching for information.
 - Ability to respond quickly thanks to a user-friendly interface.
 
----
 
-### Technologies used:
+
+## Technologies used:
 
 1. **Programming languages:**
    - **JavaScript**

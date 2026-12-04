@@ -50,7 +50,7 @@ The a phonebook is a digital tool for storing contact information, allowing you 
 
 7. **Authorization through Google:**
 
-   - Users can log in to the app via Google, which facilitates the authorization and registration process. This saves time because you do not need to create a new account manually.
+   - Users can log in to the app via `Google`, which facilitates the authorization and registration process. This saves time because you do not need to create a new account manually.
 
 
 
@@ -94,33 +94,33 @@ The a phonebook is a digital tool for storing contact information, allowing you 
 ## Technologies used:
 
 1. **Programming languages:**
-   - **JavaScript**
+   - `JavaScript`
 
 2. **Frameworks and Libraries:**
-   - **React**
-   - **React Router**  
-   - **Redux**
-   - 
+   - `React`
+   - `React Router`
+   - `Redux`
+
 3. **Databases:**
-   - **MongoDB**
+   - `MongoDB`
 
 4. **API Integration:**
-   - **SMTP**
+   - `SMTP`
 
 5. **Safety:**
-   - **OAuth 2.0**
-   - **JWT**
-   - **HTTPS**
-     **bcrypt**
+   - `OAuth 2.0`
+   - `JWT`
+   - `HTTPS`
+   - `bcrypt`
 
 6. **Other technologies:**
-   - **Git**
-   - **Cloudinary**
+   - `Git`
+   - `Cloudinary`
 
 7. **Adaptability:**
-   - **CSS Media Queries**
-   - **Flexbox**
+   - `CSS Media Queries`
+   - `Flexbox`
 
 ---
 
-The project involves the creation of a convenient and secure tool for storing contacts with the ability to add photos, edit and quickly access your favorite contacts. The application provides high security through encryption and authorization through Google, as well as adaptive design for various devices. The project includes the stages of developing the interface, functionality, testing and support.
+The project involves the creation of a convenient and secure tool for storing contacts with the ability to add photos, edit and quickly access your favorite contacts. The application provides high security through encryption and authorization through `Google`, as well as adaptive design for various devices. The project includes the stages of developing the interface, functionality, testing and support.

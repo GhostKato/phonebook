@@ -6,12 +6,9 @@ The a phonebook is a digital tool for storing contact information, allowing you 
 
 ![Phonebook](./src/img/readme/home.png)
 
-
-
 ## Features:
 
 1. **Interface:**
-
    - Simple and convenient design.
    - Search by name.
    - Ability to add new contacts with a minimum number of steps.
@@ -20,67 +17,53 @@ The a phonebook is a digital tool for storing contact information, allowing you 
 ![header](./src/img/readme/header.png)
 
 2. **Contact Categories:**
-
    - Ability to add contacts to your favorite list, for quick access.
 
 ![favourite](./src/img/readme/favourite.png)
 
 3. **Add photos:**
-
    - Each contact can be accompanied by a photo, which facilitates search and recognition.
 
 ![add-contact](./src/img/readme/add-contact.png)
 
 4. **Editing and deleting:**
-
    - Easily edit or delete contact information as needed.
 
 ![update-contact](./src/img/readme/update-contact.png)
 
 5. **Safety:**
-
    - Protection of personal data through encryption and access to the application by password.
    - The ability to change user data through a special form that allows you to edit the name, email and photo.
 
-![security](./src/img/readme/security.png)
+![Login](./src/img/readme/login.png)
 
 6. **Adaptive design:**
-
    - The application is optimized for various devices such as smartphones, tablets and desktops. Thanks to the adaptive design, users can comfortably use the application on any screen, while maintaining convenience and functionality.
 
 7. **Authorization through Google:**
-
    - Users can log in to the app via `Google`, which facilitates the authorization and registration process. This saves time because you do not need to create a new account manually.
-
-
 
 ## Stages of implementation:
 
 1. **Interface design:**
-
    - Developing interface layouts, choosing colors and fonts, creating a convenient menu and navigation.
 
-![design](./src/img/readme/design.png)
+![Сontacts](./src/img/readme/contacts.png)
 
 2. **Development of functionality:**
-
    - Implement basic features such as adding, editing and deleting contacts, searching, and making calls and sending messages to mail.
 
 ![send-message](./src/img/readme/send-message.png)
 
 3. **Testing:**
-
    - Conducting tests to ensure stable operation of the application on different devices.
 
 ![register](./src/img/readme/register.png)
 
 4. **Launch and support:**
-
    - Publish the application and then update to improve functionality based on user feedback.
 
 ![reset-password](./src/img/readme/reset-password.png)
-
-
 
 ## Advantages of using:
 
@@ -88,8 +71,6 @@ The a phonebook is a digital tool for storing contact information, allowing you 
 - Improve the organization of personal and work contacts.
 - Save time searching for information.
 - Ability to respond quickly thanks to a user-friendly interface.
-
-
 
 ## Technologies used:
 

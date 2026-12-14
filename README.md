@@ -2,75 +2,87 @@
 
 ## Description:
 
-The a phonebook is a digital tool for storing contact information, allowing you to organize phone numbers, email addresses and other important data about contacts. This project aims to create a convenient, intuitive application for quick access to information about important people in your life or business.
+The Phonebook is a digital tool for storing contact information, allowing you to organize phone numbers, email addresses, and other important data about contacts. This project aims to create a convenient, intuitive application for quick access to information about important people in your life or business.
 
 ![Phonebook](./src/img/readme/home.png)
 
 ## Features:
 
-1. **Interface:**
-   - Simple and convenient design.
-   - Search by name.
-   - Ability to add new contacts with a minimum number of steps.
-   - Display detailed information about each contact (name, phone number, email, photo).
+1. **Interface & Navigation:**
+   - Simple and convenient dark-themed design with intuitive navigation (`Home`, `Contacts`, `Favourites`, and user profile controls).
+   - Quick keyboard shortcuts (`A` to open the add contact form, `Esc` to close active forms and modals).
 
-![header](./src/img/readme/header.png)
+![Header](./src/img/readme/header.png)
 
-2. **Contact Categories:**
-   - Ability to add contacts to your favorite list, for quick access.
+2. **Contact List & Real-Time Search:**
+   - Display detailed information about each contact (name, phone number, contact type, email, and photo).
+   - Real-time search by contact name (automatically appears when the list exceeds 5 contacts).
 
-![favourite](./src/img/readme/favourite.png)
+![Contacts](./src/img/readme/contacts.png)
 
-3. **Add photos:**
-   - Each contact can be accompanied by a photo, which facilitates search and recognition.
+3. **Contact Categories & Favourites:**
+   - Organize contacts by type (`Personal`, `Work`, `Home`).
+   - Ability to add contacts to your favourites list for quick access on a dedicated page.
 
-![add-contact](./src/img/readme/add-contact.png)
+![Favourites](./src/img/readme/favourites.png)
 
-4. **Editing and deleting:**
-   - Easily edit or delete contact information as needed.
+4. **Add photos:**
+   - Each contact can be accompanied by a photo (with live image preview before uploading or a default avatar), which facilitates search and recognition.
 
-![update-contact](./src/img/readme/update-contact.png)
+![Add contact](./src/img/readme/add-contact.png)
 
-5. **Safety:**
-   - Protection of personal data through encryption and access to the application by password.
-   - The ability to change user data through a special form that allows you to edit the name, email and photo.
+5. **Editing and deleting:**
+   - Easily edit contact details, update photos, or delete contacts as needed.
+
+![Update contact](./src/img/readme/update-contact.png)
+
+6. **Quick Communication:**
+   - Initiate one-click phone calls directly from the contact card.
+   - Send email messages to contacts right from the application via a built-in modal form.
+
+![Send message](./src/img/readme/send-message.png)
+
+7. **Authentication, Safety & Profile Management:**
+   - Protection of personal data through encryption, JWT authentication, and password-protected access.
+   - Full user registration and login flow with form validation (`Formik` & `Yup`).
 
 ![Login](./src/img/readme/login.png)
+![Register](./src/img/readme/register.png)
 
-6. **Adaptive design:**
-   - The application is optimized for various devices such as smartphones, tablets and desktops. Thanks to the adaptive design, users can comfortably use the application on any screen, while maintaining convenience and functionality.
+- Password recovery system via email reset link.
 
-7. **Authorization through Google:**
-   - Users can log in to the app via `Google`, which facilitates the authorization and registration process. This saves time because you do not need to create a new account manually.
+![Reset password](./src/img/readme/reset-password.png)
+
+- Ability to update user profile data (name, email, password, and photo) via a dedicated modal form.
+
+![Update user](./src/img/readme/update-user.png)
+
+8. **Adaptive design:**
+   - The application is optimized for various devices such as smartphones, tablets, and desktops (`320px`, `768px`, `1280px+`). Thanks to the adaptive design, users can comfortably use the application on any screen while maintaining convenience and functionality.
+
+9. **Authorization through Google:**
+   - Users can log in to the app via `Google` (`OAuth 2.0`), which facilitates the authorization and registration process. This saves time because you do not need to create a new account manually.
 
 ## Stages of implementation:
 
 1. **Interface design:**
    - Developing interface layouts, choosing colors and fonts, creating a convenient menu and navigation.
 
-![Сontacts](./src/img/readme/contacts.png)
-
 2. **Development of functionality:**
-   - Implement basic features such as adding, editing and deleting contacts, searching, and making calls and sending messages to mail.
-
-![send-message](./src/img/readme/send-message.png)
+   - Implement core features such as adding, editing, and deleting contacts, real-time search, making one-click calls, and sending email messages.
 
 3. **Testing:**
-   - Conducting tests to ensure stable operation of the application on different devices.
-
-![register](./src/img/readme/register.png)
+   - Conducting tests and form validation to ensure stable operation of the application on different devices.
 
 4. **Launch and support:**
-   - Publish the application and then update to improve functionality based on user feedback.
-
-![reset-password](./src/img/readme/reset-password.png)
+   - Publish the application and continue updating functionality based on user feedback.
 
 ## Advantages of using:
 
 - Easy access to information about important people and companies.
-- Improve the organization of personal and work contacts.
+- Improved organization of personal, work, and home contacts.
 - Save time searching for information.
-- Ability to respond quickly thanks to a user-friendly interface.
+- Ability to respond quickly thanks to one-click calls, built-in email messaging, and a user-friendly interface.
 
 ## Technologies used:
 
@@ -80,12 +92,15 @@ The a phonebook is a digital tool for storing contact information, allowing you 
 2. **Frameworks and Libraries:**
    - `React`
    - `React Router`
-   - `Redux`
+   - `Redux Toolkit`
+   - `Formik` & `Yup`
+   - `Vite`
 
 3. **Databases:**
    - `MongoDB`
 
 4. **API Integration:**
+   - `Axios`
    - `SMTP`
 
 5. **Safety:**
@@ -99,9 +114,10 @@ The a phonebook is a digital tool for storing contact information, allowing you 
    - `Cloudinary`
 
 7. **Adaptability:**
+   - `CSS Modules`
    - `CSS Media Queries`
    - `Flexbox`
 
 ---
 
-The project involves the creation of a convenient and secure tool for storing contacts with the ability to add photos, edit and quickly access your favorite contacts. The application provides high security through encryption and authorization through `Google`, as well as adaptive design for various devices. The project includes the stages of developing the interface, functionality, testing and support.
+The project involves the creation of a convenient and secure tool for storing contacts with the ability to add photos, edit, and quickly access your favourite contacts. The application provides high security through encryption and authorization through `Google`, as well as adaptive design for various devices. The project includes the stages of developing the interface, functionality, testing, and support.

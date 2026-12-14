@@ -1,4 +1,4 @@
-# Individual project: phonebook
+# Individual project: Phonebook
 
 ## Description:
 

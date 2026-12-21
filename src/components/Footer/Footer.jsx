@@ -1,5 +1,5 @@
 import s from "./Footer.module.css";
-import ghostLogo from "../../img/logo_dev_2d_transp.png";
+import ghostLogo from "../../img/logo_dev_2d_transp_dark.png";
 
 const START_YEAR = 2024;
 

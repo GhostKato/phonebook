@@ -129,27 +129,6 @@
   .iconClose {
     font-size: 30px;
   }
-
-  .btnDelete {
-    bottom: 35px;
-    left: 25px;
-  }
-
-  .iconDelete {
-    font-size: 40px;
-  }
-
-  .previewImage {
-    width: 400px;
-  }
-
-  .btnFileCont {
-    width: 400px;
-  }
-
-  .btnFileIcon {
-    font-size: 60px;
-  }
 }
 
 @media (min-width: 1280px) {

@@ -1,13 +1,18 @@
-import { useState, useEffect } from 'react';
+import { useState, useEffect } from "react";
 
 const useResponsiveName = (name, maxLength = 10) => {
-  const [responsiveName, setResponsiveName] = useState(name);
+  const [responsiveName, setResponsiveName] = useState(name || "");
 
   useEffect(() => {
     const handleResize = () => {
+      if (!name) {
+        setResponsiveName("");
+        return;
+      }
+
       if (window.innerWidth <= 430) {
         setResponsiveName(
-          name.length > maxLength ? `${name.slice(0, maxLength)}...` : name
+          name.length > maxLength ? `${name.slice(0, maxLength)}...` : name,
         );
       } else {
         setResponsiveName(name);
@@ -16,9 +21,9 @@ const useResponsiveName = (name, maxLength = 10) => {
 
     handleResize();
 
-    window.addEventListener('resize', handleResize);
+    window.addEventListener("resize", handleResize);
     return () => {
-      window.removeEventListener('resize', handleResize);
+      window.removeEventListener("resize", handleResize);
     };
   }, [name, maxLength]);
 
